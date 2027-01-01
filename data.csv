@@ -1,0 +1,203 @@
+text,label
+The system shall respond to a search query within 2 seconds.,0
+The system shall lock an account after 5 failed login attempts.,0
+The application shall encrypt stored passwords using bcrypt.,0
+The sensor shall sample temperature every 500 milliseconds.,0
+The system shall retain audit logs for 365 days.,0
+The API shall return HTTP 400 when a required field is missing.,0
+The system shall support 200 concurrent users.,0
+The vehicle controller shall stop the motor within 100 milliseconds of a fault.,0
+The software shall export reports in PDF format.,0
+The system shall back up the database every 24 hours.,0
+The radio shall operate between -20 and 55 degrees Celsius.,0
+The dashboard shall refresh telemetry every 5 seconds.,0
+The system shall require multifactor authentication for administrator accounts.,0
+The battery shall power the device for at least 8 hours.,0
+The server shall restart a failed service within 30 seconds.,0
+The system shall reject uploaded files larger than 25 MB.,0
+The application shall log each configuration change with a timestamp and user ID.,0
+The receiver shall detect signals of -90 dBm or stronger.,0
+The system shall terminate idle sessions after 15 minutes.,0
+The simulator shall record each test run in a CSV file.,0
+The system shall be fast.,1
+The application shall be user friendly.,1
+The system should handle errors appropriately.,1
+The software shall provide adequate security.,1
+The system shall respond quickly to most requests.,1
+The interface shall be easy to use.,1
+The system shall support many users.,1
+The device shall have sufficient battery life.,1
+The system may export reports if possible.,1
+The application shall be robust and reliable.,1
+The system shall process data efficiently.,1
+The software should be flexible enough for future needs.,1
+The system shall minimize downtime.,1
+Logs shall be kept for a reasonable period.,1
+The system shall perform well under heavy load.,1
+The dashboard shall update frequently as needed.,1
+"The system shall be secure, etc.",1
+The product shall work normally in harsh environments.,1
+The system shall provide timely notifications.,1
+The design should be modern and intuitive.,1
+The app shall attach my resume to each job application it sends.,0
+The app shall notify me of new job postings within 1 hour.,0
+The app shall never disfunction.,1
+The app shall answer at least 18 of 20 sample questions correctly.,0
+The app shall not be subjected to inaccuracy.,1
+The design should be professional.,1
+The software should be ideal.,1
+The system shall never downtime longer for a few minutes.,1
+The system shall be adjustable for any adjustments.,1
+The software will be kept up to date at all time.,1
+The app shall lock a user's account after 3 failed login attempts.,0
+The app shall reject resume uploads larger than 5 MB.,0
+The app shall send an interview reminder 24 hours before the scheduled time.,0
+The app shall load the job search page within 3 seconds.,0
+The app shall display 20 job postings per page.,0
+The app shall delete a user's saved resume within 24 hours of a deletion request.,0
+The app shall encrypt stored resumes.,0
+The app shall be 100% user friendly.,1
+The system shall pass all reasonable tests.,1
+Navigation shall be simple for the average user.,1
+Unit tests shall cover at least 80 percent of source lines.,0
+The simulator shall model at least 50 sensors at once.,0
+The simulator shall run fast enough.,1
+The user shall be able to reset a password using an emailed link.,0
+Error messages shall be helpful.,1
+The tool shall integrate well with other tools.,1
+The system shall work with most common formats.,1
+Passwords shall be hard to guess.,1
+"The integration shall transfer 1,000 records without data loss.",0
+The tool shall keep the last 10 versions of each requirement.,0
+The tool shall display the parent requirement on each child requirement page.,0
+The system shall be available as much as possible.,1
+The tool shall handle many versions.,1
+Data transfer shall be smooth.,1
+The app shall sort job postings by date posted.,0
+The tool shall provide useful reports.,1
+The tool shall manage requirements effectively.,1
+The software shall be modern.,1
+Requirements shall be reviewed regularly.,1
+The device shall be durable.,1
+Security patches shall be applied in a timely fashion.,1
+The simulator shall log every injected fault with its start time.,0
+The predicted temperature shall be within 2 degrees of the recorded test data.,0
+The tool shall import 500 requirements from a spreadsheet within 60 seconds.,0
+The system shall encrypt stored resumes using AES-256.,0
+Changes shall be tracked as appropriate.,1
+The model shall output position in meters.,0
+Suspicious activity shall be handled swiftly.,1
+The tool shall make traceability easy.,1
+The system shall use strong encryption.,1
+The gateway shall queue messages while the receiving service is offline.,0
+The application shall never write passwords to log files.,0
+The tool shall be 100% intuitive.,1
+The 1st release shall be as stable as possible.,1
+The simulator shall support complex scenarios.,1
+The app shall show relevant job postings.,1
+The simulator shall stop a run when the user clicks Stop.,0
+The simulator shall give good results 99% of the time without problems.,1
+The app shall hide postings that are marked closed.,0
+The test suite shall cover the important features.,1
+The system shall require a verification code when signing in from a new device.,0
+The application shall run on macOS and Windows.,0
+Support shall be provided when appropriate.,1
+The model shall capture all relevant behavior.,1
+The system shall deny access to users without an assigned role.,0
+The system shall scan each uploaded file for malware before saving it.,0
+The simulator shall load scenario files in JSON format.,0
+Access shall be limited to appropriate people.,1
+The system shall use resources wisely.,1
+Logs shall contain enough detail.,1
+The service shall handle 100 requests per second with no errors.,0
+The sensor shall be sufficiently sensitive.,1
+The app shall offer helpful suggestions.,1
+The test suite shall finish within 10 minutes.,0
+The app shall look clean.,1
+The software shall display an error message when the input file is empty.,0
+The tool shall mark linked test cases for review when a requirement changes.,0
+The service shall retry a failed request 3 times before reporting an error.,0
+The system shall require a reason before an approved requirement can be edited.,0
+The alarm shall sound when the cabinet door is opened.,0
+The system shall recover gracefully from errors.,1
+The application shall run well on all devices.,1
+The simulator shall use a time step of 10 milliseconds.,0
+The API shall return HTTP 401 when the token is missing.,0
+The session token shall expire after 8 hours.,0
+The test tool shall record pass or fail for each test case.,0
+Testing shall be thorough.,1
+The interface shall send timestamps in UTC.,0
+The pump shall shut off when pressure exceeds 150 psi.,0
+The app shall show a confirmation message after an application is submitted.,0
+The tool shall export the traceability matrix as a CSV file.,0
+The system shall sync records with the partner database every 15 minutes.,0
+Test reports shall be easy to read.,1
+The alarm shall be loud enough.,1
+The system shall scale as needed.,1
+The system shall disable an account that is unused for 90 days.,0
+The system shall record every failed login with the source IP address.,0
+The app shall be 100% reliable.,1
+The model should be detailed where necessary.,1
+The system shall protect sensitive data properly.,1
+The report shall include the date it was generated.,0
+The server shall block an IP address after 10 failed requests in one minute.,0
+The model shall reject negative values for vehicle mass.,0
+Defects shall be fixed quickly.,1
+Important requirements shall get extra attention.,1
+The test report shall list every failed test with its error message.,0
+The simulator shall save the random seed used in each run.,0
+The simulator shall be realistic.,1
+Requirements shall be written clearly.,1
+Users shall be satisfied with the experience.,1
+The API shall be well designed.,1
+Passwords shall contain at least 12 characters.,0
+The app shall save a draft every 30 seconds.,0
+The system shall be highly secure.,1
+The simulator shall be easy to configure.,1
+The dashboard shall be informative.,1
+The system shall apply critical security patches within 14 days of release.,0
+Backups shall be performed periodically.,1
+The system shall delete temporary files when a session ends.,0
+The dashboard shall show the number of open defects.,0
+The system shall email the administrator when a scheduled job fails.,0
+The checklist shall be reasonably complete.,1
+The tool shall rerun only the failed tests when the user selects Retry Failed.,0
+The Submit button shall stay disabled until all required fields are filled.,0
+Data shall be synchronized often.,1
+The code shall be high quality.,1
+The API shall respond to a health check within 500 milliseconds.,0
+The test tool shall attach a screenshot to each failed interface test.,0
+Results shall be presented in a meaningful way.,1
+The API shall accept and return data in JSON format.,0
+The system shall follow best practices.,1
+The tool shall record the author of every requirement change.,0
+The planner shall warn the user when two events overlap.,0
+The model shall be reasonably accurate.,1
+The service shall rarely fail.,1
+Each test case shall link to at least one requirement.,0
+The tool shall block deletion of a requirement that has linked test cases.,0
+Only administrators shall be able to delete audit logs.,0
+The system shall be maintainable.,1
+The simulator shall produce identical output for identical inputs and seed.,0
+The planner shall save the user a lot of time.,1
+The tool shall support large projects.,1
+The sensor shall report a reading once per second.,0
+The product shall require minimal maintenance.,1
+The software shall be adequately tested.,1
+The checklist shall include every vendor listed for the event.,0
+The system shall be 10 times more secure than before.,1
+The tool shall assign a unique ID to each requirement.,0
+The system shall be resistant to attacks.,1
+The device shall start up promptly.,1
+The tool shall reject duplicate requirement IDs.,0
+The system shall be 2 times more flexible.,1
+The build shall fail if any unit test fails.,0
+The service shall discard messages that fail schema validation.,0
+The build process shall be efficient.,1
+The interface shall be compatible with future systems.,1
+The system shall integrate seamlessly with existing systems.,1
+The app shall feel responsive.,1
+The device shall power on within 20 seconds.,0
+The system shall restore from backup within 4 hours.,0
+The simulator shall complete a 60-minute scenario in under 5 minutes.,0
+The system shall encrypt network traffic using TLS 1.3.,0
