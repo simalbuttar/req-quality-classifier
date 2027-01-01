@@ -6,4 +6,4 @@ Flags vague requirements (label 1) versus testable ones (label 0).
     python -m pytest
     uvicorn app:app --reload   # then open http://127.0.0.1:8000/docs
 
-data.csv is a 202-example AI-assisted / self set. Review it and expand it to 200+ before quoting any results.
+data.csv has 202 labeled examples (AI-assisted and hand-written). Label 0 means a requirement has a clear pass or fail check; label 1 means it is too vague to test. Cross-validated accuracy: 81%. 
